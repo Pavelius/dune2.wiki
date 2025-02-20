@@ -6,7 +6,7 @@ This explain combat mechanic used in this project. It can be different from orig
 
 Each unit have this stats:
 
-- `Armor`: remove this amount from each damage taken. If result this substraction is `0`, then there is a 50% chance make it to `1`.
+- `Armor`: remove this amount from each damage taken. If result is `0` there is a 50% chance transform it to `1`.
 - `Damage`: damage depends on weapon rather that unit. It is value of hits taken on each shoot.
 
 ## Shooting
