@@ -1,4 +1,4 @@
-#General
+# General
 
 This explain combat mechanic used in this project. It can be different from original game (I don't know what mechanic used in original game).
 
