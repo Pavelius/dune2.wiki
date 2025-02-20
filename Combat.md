@@ -11,4 +11,5 @@ Each unit have this stats:
 
 # Shooting
 
-Each shoot target map tile not unit. If unit or building is placed on that tile, it as hitted.
+Each shoot target map tile not unit. If unit or building is placed on that tile, it take damage.
+Some unit can shoot more that once per turn. In that case first attack always hit. Starting with second attack have 40% chance to hit nearest tile. So twice attack is not always twice damage. And twice attack can cause friendly fire.
